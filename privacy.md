@@ -3,12 +3,12 @@ layout: page
 title: Privacy policy
 description: What the Love the Darts app keeps on your phone, and the little that ever leaves it.
 permalink: /privacy/
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 Love the Darts keeps your games on your phone. There are no accounts, ads, analytics or tracking, and the app does not send your games, stats or profile to me or anyone else.
 
-The app is made by Matthew Barwick, an independent developer in Canada (“I” and “me” below). For any privacy question, write to [support@barwick.io](mailto:support@barwick.io).
+The app is made by Matthew Barwick, an independent developer in Canada (“I” and “me” below). For any privacy question, write to [app.lovethedarts@gmail.com](mailto:app.lovethedarts@gmail.com).
 
 ## What stays on your phone
 
@@ -64,7 +64,7 @@ Nobody beyond Apple and Google, as described above. I don’t sell or rent perso
 
 ## Your rights
 
-Depending on where you live, you may have the right to see, correct or delete personal information I hold about you, or to object to how I use it. Email [support@barwick.io](mailto:support@barwick.io) and I’ll reply within 30 days. You can also complain to your local privacy regulator.
+Depending on where you live, you may have the right to see, correct or delete personal information I hold about you, or to object to how I use it. Email [app.lovethedarts@gmail.com](mailto:app.lovethedarts@gmail.com) and I’ll reply within 30 days. You can also complain to your local privacy regulator.
 
 ## Children
 

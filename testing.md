@@ -3,12 +3,12 @@ layout: page
 title: What to test
 description: What to try in the Love the Darts test version, and how to say what went wrong.
 permalink: /testing/
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 Thanks for testing Love the Darts! You throw real darts at a real board, and the app gives you opponents, a career and a caller. Play it however you like. If you’re short on time, do the first card below.
 
-For any question about the test, write to [support@barwick.io](mailto:support@barwick.io).
+For any question about the test, write to [app.lovethedarts@gmail.com](mailto:app.lovethedarts@gmail.com).
 
 ## Start here
 
@@ -39,7 +39,7 @@ It opens the rest of the career, tournaments, Killer in Party and every practice
 ## How to tell me
 
 - **With a screenshot:** take one in the app, tap the thumbnail, then Share Beta Feedback. This is the best way, because it tells me your phone and version too.
-- **By email:** write to [support@barwick.io](mailto:support@barwick.io), with the version and build from About, at the bottom of Settings.
+- **By email:** write to [app.lovethedarts@gmail.com](mailto:app.lovethedarts@gmail.com), with the version and build from About, at the bottom of Settings.
 
 ## Good to know
 
