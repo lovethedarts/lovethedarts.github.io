@@ -3,7 +3,7 @@ layout: page
 title: Privacy policy
 description: What the Love the Darts app keeps on your phone, and the little that ever leaves it.
 permalink: /privacy/
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 Love the Darts keeps your games on your phone. There are no accounts, ads, analytics or tracking, and the app does not send your games, stats or profile to me or anyone else.
@@ -57,8 +57,8 @@ Nobody beyond Apple and Google, as described above. I don’t sell or rent perso
 
 ## How long it’s kept, and deleting it
 
-- **On your phone:** saved data stays until you delete it. Delete profile, on your profile page in the app, clears your profile, career, matches, practice, stats and any other players.
-- **Safety copies:** the app sometimes keeps a copy of an older save after an update, or of a save it couldn’t read. Delete profile may leave those copies behind. Deleting the app from your phone always removes them.
+- **On your phone:** saved data stays until you delete it. Erase everything, at the bottom of Settings, clears every player, your career, matches, practice, stats and settings.
+- **Safety copies:** the app sometimes keeps a copy of an older save after an update, or of a save it couldn’t read. Erase everything removes those copies too, and so does deleting the app.
 - **Backups:** copies in a phone backup last as long as that backup does.
 - **Emails and test feedback:** I delete my copies within 12 months of our last contact about them, or sooner if you ask. Apple keeps its own copy of TestFlight feedback for one year.
 
